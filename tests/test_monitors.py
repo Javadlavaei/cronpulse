@@ -11,8 +11,8 @@ from django.utils import timezone
 os.environ.setdefault("DJANGO_SETTINGS_MODULE", "config.settings")
 django.setup()
 
-from monitors.models import AlertChannel, AlertKind, Incident, Monitor, MonitorStatus, PingKind  # noqa: E402
-from monitors.services import dispatch_alert, evaluate_deadlines, record_ping  # noqa: E402
+from monitors.models import AlertChannel, AlertKind, Incident, Monitor, MonitorStatus, PingKind
+from monitors.services import dispatch_alert, evaluate_deadlines, record_ping
 
 
 @pytest.fixture(autouse=True)

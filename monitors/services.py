@@ -7,7 +7,15 @@ import httpx
 from django.db import transaction
 from django.utils import timezone
 
-from monitors.models import AlertChannel, AlertKind, Incident, Monitor, MonitorStatus, Ping, PingKind
+from monitors.models import (
+    AlertChannel,
+    AlertKind,
+    Incident,
+    Monitor,
+    MonitorStatus,
+    Ping,
+    PingKind,
+)
 
 logger = logging.getLogger("cronpulse")
 

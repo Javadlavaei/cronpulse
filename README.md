@@ -1,6 +1,6 @@
 # cronpulse
 
-Self-hosted cron heartbeat and background job monitor built with Django, SQLite, a minimalist dark status dashboard, and Webhook/Telegram alerting.
+Cron heartbeat and background job monitor built with Django, SQLite, a compact dark status dashboard, and Webhook/Telegram alerts.
 
 ## Features
 
